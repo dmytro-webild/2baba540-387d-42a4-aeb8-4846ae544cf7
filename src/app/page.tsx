@@ -57,45 +57,45 @@ export default function LandingPage() {
       description="Stop losing leads to missed inquiries. We automate your client interactions and create stunning, AI-driven content that wins listings."
       leftCarouselItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/a-futuristic-ai-powered-real-estate-dash-1774947964832-60148622.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/a-futuristic-ai-powered-real-estate-dash-1774947964832-60148622.png?_wi=1",
           imageAlt: "AI Dashboard",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/abstract-ai-networking-connection-in-rea-1774947930453-2dba9473.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/abstract-ai-networking-connection-in-rea-1774947930453-2dba9473.png?_wi=1",
           imageAlt: "Networking",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/friendly-chatbot-interface-helping-real--1774947930743-d60ea592.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/friendly-chatbot-interface-helping-real--1774947930743-d60ea592.png?_wi=1",
           imageAlt: "Chatbot",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/generative-ai-workspace-creating-beautif-1774947933309-e4f833d2.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/generative-ai-workspace-creating-beautif-1774947933309-e4f833d2.png?_wi=1",
           imageAlt: "Workspace",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/a-futuristic-ai-powered-real-estate-dash-1774947964832-60148622.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/a-futuristic-ai-powered-real-estate-dash-1774947964832-60148622.png?_wi=2",
           imageAlt: "Dashboard Detail",
         },
       ]}
       rightCarouselItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/abstract-ai-networking-connection-in-rea-1774947930453-2dba9473.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/abstract-ai-networking-connection-in-rea-1774947930453-2dba9473.png?_wi=2",
           imageAlt: "Connection",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/a-futuristic-ai-powered-real-estate-dash-1774947964832-60148622.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/a-futuristic-ai-powered-real-estate-dash-1774947964832-60148622.png?_wi=3",
           imageAlt: "Interface",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/friendly-chatbot-interface-helping-real--1774947930743-d60ea592.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/friendly-chatbot-interface-helping-real--1774947930743-d60ea592.png?_wi=2",
           imageAlt: "Service",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/generative-ai-workspace-creating-beautif-1774947933309-e4f833d2.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/generative-ai-workspace-creating-beautif-1774947933309-e4f833d2.png?_wi=2",
           imageAlt: "Strategy",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/abstract-ai-networking-connection-in-rea-1774947930453-2dba9473.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/abstract-ai-networking-connection-in-rea-1774947930453-2dba9473.png?_wi=3",
           imageAlt: "High-Tech",
         },
       ]}
@@ -171,7 +171,7 @@ export default function LandingPage() {
           icon: PenTool,
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/friendly-chatbot-interface-helping-real--1774947930743-d60ea592.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/friendly-chatbot-interface-helping-real--1774947930743-d60ea592.png?_wi=3"
       mediaAnimation="slide-up"
     />
   </div>
@@ -189,7 +189,7 @@ export default function LandingPage() {
             "AI",
             "Speed",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/friendly-chatbot-interface-helping-real--1774947930743-d60ea592.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/friendly-chatbot-interface-helping-real--1774947930743-d60ea592.png?_wi=4",
         },
         {
           id: "f2",
@@ -198,7 +198,7 @@ export default function LandingPage() {
             "Leads",
             "Growth",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/generative-ai-workspace-creating-beautif-1774947933309-e4f833d2.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/generative-ai-workspace-creating-beautif-1774947933309-e4f833d2.png?_wi=3",
         },
         {
           id: "f3",
@@ -207,7 +207,7 @@ export default function LandingPage() {
             "Content",
             "Marketing",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/a-futuristic-ai-powered-real-estate-dash-1774947964832-60148622.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BhilgI0sVOTaVpJMQlY4EkeqN6/a-futuristic-ai-powered-real-estate-dash-1774947964832-60148622.png?_wi=4",
         },
       ]}
       title="Why Real Estate Leaders Choose Elevate"
@@ -226,7 +226,7 @@ export default function LandingPage() {
           quote: "My lead conversion rates doubled in just 30 days.",
           name: "Sarah Miller",
           role: "Broker",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-businessman-with-crossed-arms_23-2147955274.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-businessman-with-crossed-arms_23-2147955274.jpg?_wi=1",
         },
         {
           id: "2",
@@ -258,7 +258,7 @@ export default function LandingPage() {
           quote: "Efficient, powerful, and truly game-changing for our team.",
           name: "Laura Vance",
           role: "Principal",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-businessman-with-crossed-arms_23-2147955274.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-businessman-with-crossed-arms_23-2147955274.jpg?_wi=2",
         },
       ]}
       title="Results You Can Trust"
